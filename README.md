@@ -9,8 +9,8 @@ dump their contents with optional syntax highlighting.
 ## Install
 
 ```bash
-# Install as a CLI tool
-uv tool install cclog
+# Install directly from GitHub
+uv tool install git+https://github.com/SnapLogic/cclog.git
 
 # Or for development
 uv pip install -e .
